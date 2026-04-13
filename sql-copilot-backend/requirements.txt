@@ -1,0 +1,29 @@
+# ─────────────────────────────────────────────────────
+#  SQL Copilot — Python Backend Dependencies
+#  All packages are FREE and open-source.
+#  Install: pip install -r requirements.txt
+# ─────────────────────────────────────────────────────
+
+# API server
+fastapi
+uvicorn
+python-multipart
+
+# Data validation
+pydantic
+
+# Environment config
+python-dotenv
+
+# LangChain — LLM orchestration
+langchain
+langchain-community
+langchain-core
+langchain-ollama        # updated Ollama integration (no deprecation warnings)
+
+# Database ORM — runs SQL queries safely
+sqlalchemy
+
+# Data processing — used for CSV export and type detection
+pandas
+tabulate
